@@ -31,3 +31,16 @@ Project descriptions and statuses are an initial editorial draft based on the cu
 ## Intellectual property and credits
 
 Keep source files, dated drafts, design assets, contribution notes, AI/tool assistance notes and relevant licenses in the project's records. Ownership agreements and copyright eligibility are distinct; AI-assisted material is not automatically copyrightable in full.
+
+
+## Headquarters content
+
+The site now serves as the public Creative Entire headquarters, with:
+- Studio overview and interactive project portfolio
+- Six client service areas
+- About the founder, Timothy James Hair
+- Creative media feature: SIGNAL / 001
+- Direct contact email: contact@creativeentire.store
+- The seven projects currently represented in the portfolio
+
+The project and media archive should be updated as work is completed and approved for public display. Do not publish private source files, unreleased client materials, or confidential research.
