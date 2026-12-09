@@ -88,3 +88,20 @@
 .showcase-cta-copy{max-width:680px}
 .showcase-cta .contact-copy{max-width:590px}
 @media(max-width:600px){.showcase-cta .contact-inner{min-height:0}}
+
+
+/* Desktop reading-comfort pass — retain the portfolio's dark studio palette. */
+@media (min-width: 1024px) {
+  body { font-size: 16px; line-height: 1.72; }
+  .section-wrap { width: min(1240px, calc(100% - 112px)); }
+  p, .service-description, .about-copy, .contact-copy, .project-description {
+    max-width: 68ch;
+    line-height: 1.8;
+    text-wrap: pretty;
+  }
+  .service-card p, .price-card p, .local-card p { max-width: 52ch; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+@media (min-width: 1440px) {
+  .section-wrap { width: min(1320px, calc(100% - 144px)); }
+}
