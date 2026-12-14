@@ -7,6 +7,7 @@ A lightweight, responsive portfolio for Creative Entire. This is a separate publ
 - `index.html` — portfolio structure and project content
 - `styles.css` — responsive visual system
 - `app.js` — project filtering, search and project detail dialogs
+- `client-start-20261214.html` — standalone client-acquisition page with service pricing and project inquiry form
 
 ## Preview locally
 
