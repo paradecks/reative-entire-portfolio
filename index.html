@@ -148,6 +148,42 @@
 @media(max-width:760px){.ce-footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 22px}.ce-footer-brand-block{grid-column:1/-1}.ce-footer-bottom{align-items:flex-start;flex-direction:column;gap:8px}}
 @media(max-width:390px){.ce-footer-main{gap:26px 14px}.ce-footer-col a{font-size:11px}}
 </style>
+
+<style id="ce-common-visual-theme">
+:root{--bg:#11100e;--panel:#191714;--panel2:#25211d;--text:#e9e3d7;--muted:#bcb6ac;--line:rgba(233,227,215,.2);--lime:#ff5b22;--orange:#ff5b22;--teal:#54d6c5}
+body{background:var(--bg);color:var(--text)}
+.topbar{background:rgba(17,16,14,.94);border-color:var(--line)}
+.nav a:hover,.text-link:hover{color:var(--orange)}
+.nav-contact{border-color:rgba(255,91,34,.65)}
+.nav-contact span,.eyebrow,.pulse,.eyebrow-line{color:var(--orange)}
+.pulse{background:var(--orange);box-shadow:0 0 13px var(--orange)}
+.gradient-text{background:linear-gradient(100deg,var(--orange),var(--teal));background-clip:text;color:transparent}
+.button-primary,.button,.filter.active,.filter:hover{background:var(--orange);border-color:var(--orange);color:#17100d}
+.ecosystem-panel{background:radial-gradient(ellipse at center,#33231b 0%,#171411 65%);border-color:var(--line)}
+.eco-lines path{stroke:rgba(255,91,34,.65);stroke-dasharray:5 7;animation:ce-lines-flow 22s linear infinite}
+.eco-center{background:radial-gradient(circle at 35% 30%,#493025,#1a100d 78%);border-color:var(--orange);box-shadow:0 0 70px rgba(255,91,34,.18);color:var(--text);text-decoration:none}
+.eco-center small,.eco-node i,.eco-node small{color:var(--orange)}
+.eco-node{background:rgba(17,16,14,.94);border-color:rgba(233,227,215,.25);color:var(--text);text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+.eco-node:hover,.eco-node:focus-visible{border-color:var(--orange);box-shadow:0 0 24px rgba(255,91,34,.2);transform:translateY(-3px);outline:none}
+.eco-lines{animation:ce-lines-rotate 90s linear infinite;transform-origin:center}
+.eco-note{color:var(--muted)}
+.projects-section{background:#191714}
+.project-card{background:#191714;border-color:var(--line)}
+.project-card:hover{border-color:var(--orange)}
+.card-kicker,.card-link span,.card-link:hover,.search-box{color:var(--orange)}
+.search-box{border-color:var(--line)}
+.status-active{color:var(--orange);border-color:rgba(255,91,34,.6)}
+.ce-ecosystem-footer{background:#11100e;color:#e9e3d7}
+.ce-footer-brand{color:#e9e3d7}.ce-footer-brand-top b{color:#ff5b22}.ce-footer-brand-bottom,.ce-footer-intro,.ce-footer-note{color:#bcb6ac}
+.ce-footer-col h3{color:#ff5b22}.ce-footer-col a{color:#e9e3d7}.ce-footer-col a:hover{color:#ff5b22}
+.ce-footer-copyright{color:#e9e3d7}
+.ce-footer-orbit{display:flex;align-items:center;gap:10px;margin-top:24px;color:var(--text);font:8px var(--mono);letter-spacing:.1em}
+.ce-footer-orbit>span{width:35px;height:35px;border:1px solid var(--orange);border-radius:50%;display:grid;place-items:center;font:800 13px var(--sans)}
+.ce-footer-orbit>i{width:44px;height:19px;border:1px solid rgba(255,91,34,.6);border-radius:50%;transform:rotate(-25deg);margin-left:-30px}
+.ce-footer-orbit>b{font-weight:500}
+@keyframes ce-lines-flow{to{stroke-dashoffset:-180}}@keyframes ce-lines-rotate{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.eco-lines{animation:none!important}}
+</style>
 </head>
 <body>
   <div class="site-shell">
@@ -217,14 +253,14 @@
       <section class="section-wrap ecosystem section-pad" id="ecosystem">
         <div class="section-heading"><div><div class="eyebrow">01 / THE FRAMEWORK</div><h2>A universe of projects.<br><span class="muted">One connected vision.</span></h2></div><p class="section-intro">Each project has its own purpose and identity. Together, they explore how creative intelligence, tools, research and original work can reinforce one another.</p></div>
         <div class="ecosystem-panel">
-          <div class="eco-center"><span class="eco-symbol">CE</span><strong>CREATIVE ENTIRE</strong><small>THE CONNECTIVE STUDIO</small></div>
-          <div class="eco-node node-a"><i>01</i><b>DISCOVER</b><small>THEORY NEXUS</small></div>
-          <div class="eco-node node-b"><i>02</i><b>ARCHITECT</b><small>T.H.E.O.R.Y. OS</small></div>
-          <div class="eco-node node-c"><i>03</i><b>CREATE</b><small>CREATEFLOW OS</small></div>
-          <div class="eco-node node-d"><i>04</i><b>EXPRESS</b><small>ART · MUSIC · STORY</small></div>
-          <div class="eco-node node-e"><i>05</i><b>EXPLORE</b><small>HUMANITY 2.0</small></div>
+          <a class="eco-center" href="https://creativeentire.store/" aria-label="Creative Entire home"><span class="eco-symbol">CE</span><strong>CREATIVE ENTIRE</strong><small>CONNECT · CREATE · BUILD</small></a>
+          <a class="eco-node node-a" href="https://www.theoryoperations.com/" target="_blank" rel="noopener"><i>01</i><b>T.H.E.O.R.Y.</b><small>RESEARCH &amp; SYSTEMS ↗</small></a>
+          <a class="eco-node node-b" href="https://melorix.creativeentire.store/"><i>02</i><b>MELORIX ENGINE</b><small>MUSIC INTELLIGENCE ↗</small></a>
+          <a class="eco-node node-c" href="https://showcase.creativeentire.store/"><i>03</i><b>SHOWCASE</b><small>TOOLS &amp; EXPERIENCES ↗</small></a>
+          <a class="eco-node node-d" href="#services"><i>04</i><b>SERVICES</b><small>CREATIVE SUPPORT ↗</small></a>
+          <a class="eco-node node-e" href="#in-development"><i>05</i><b>CARD TOOLS</b><small>IN DEVELOPMENT ↗</small></a>
           <svg class="eco-lines" viewBox="0 0 900 440" preserveAspectRatio="none" aria-hidden="true"><path d="M450 220 L160 85 M450 220 L740 85 M450 220 L160 355 M450 220 L740 355 M450 220 L450 28"/></svg>
-          <p class="eco-note">A conceptual map of related work — not a claim that every project is technically integrated.</p>
+          <p class="eco-note">Independent destinations connected by a shared creative identity. Each project keeps its own purpose and direction.</p>
         </div>
       </section>
 
@@ -318,6 +354,7 @@
         <span class="ce-footer-brand-bottom">ENTIRE</span>
       </a>
       <p class="ce-footer-intro">Different worlds. One creative signal. Independent ideas, connected possibilities.</p>
+      <a class="ce-footer-orbit" href="https://creativeentire.store/#ecosystem-orbit" aria-label="Explore the Creative Entire ecosystem"><span>CE</span><i></i><b>EXPLORE THE ECOSYSTEM ↗</b></a>
     </div>
     <nav class="ce-footer-col" aria-label="Explore Creative Entire">
       <h3>EXPLORE</h3>
