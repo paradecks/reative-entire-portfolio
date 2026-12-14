@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111514">
+<meta name="description" content="Start a website or creative digital project with Creative Entire. Clear scope, practical pricing and a direct conversation.">
+<title>Start a Project — Creative Entire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111514;--panel:#191f1d;--panel2:#202825;--text:#f2f3ec;--muted:#a0aaa3;--line:#303a35;--lime:#c5f36b;--orange:#ff8759;--mono:"DM Mono",monospace;--sans:"Manrope",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#111514}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:-.5px;line-height:1.1}.brand b{color:var(--orange)}.brand small{display:block;font:9px var(--mono);letter-spacing:3px;color:var(--muted);margin-top:5px}.navlinks{display:flex;gap:24px;align-items:center;font-size:12px;color:#d2d9d2}.navlinks a:hover{color:var(--lime)}.nav-cta{border:1px solid var(--orange);padding:10px 14px}
+.hero{padding:92px 0 76px;position:relative;overflow:hidden}.eyebrow{font:10px var(--mono);letter-spacing:1.8px;color:var(--lime);text-transform:uppercase}.hero h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-5px;margin:22px 0;max-width:850px}.hero h1 em{font-style:normal;color:var(--lime)}.lede{max-width:640px;color:#b6c0b8;font-size:16px;line-height:1.85}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 19px;font-size:11px;font-weight:800;letter-spacing:.4px;border:1px solid var(--line)}.primary{background:var(--lime);border-color:var(--lime);color:#172015}.outline:hover,.btn:hover{transform:translateY(-2px)}.primary:hover{background:#d7ff8e}.hero-note{margin-top:26px;color:#849087;font:9px var(--mono);letter-spacing:.6px}
+.section{padding:68px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:28px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-2px;margin:10px 0 0}.section-head p{max-width:420px;color:var(--muted);font-size:12px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);padding:24px;min-height:230px;display:flex;flex-direction:column}.card .num{font:9px var(--mono);color:var(--orange);letter-spacing:1.3px}.card h3{font-size:17px;margin:17px 0 8px}.card p{color:var(--muted);font-size:12px;line-height:1.8;margin:0 0 18px}.price{margin-top:auto;font-weight:800;color:var(--lime);font-size:21px}.price small{font:9px var(--mono);color:#9ba79e;display:block;margin-top:3px;letter-spacing:.8px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:1px solid #64745d;padding:17px 12px 0 0}.step b{display:block;font:10px var(--mono);color:var(--lime);letter-spacing:1px}.step h3{font-size:14px;margin:10px 0 5px}.step p{font-size:11px;color:var(--muted);line-height:1.75;margin:0}
+.inquiry{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}.inquiry-copy p{color:var(--muted);font-size:13px;line-height:1.9}.contact-email{color:var(--lime);font-weight:700}.form{background:var(--panel);border:1px solid var(--line);padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font:9px var(--mono);letter-spacing:1px;color:#cbd4cc;text-transform:uppercase}.field input,.field select,.field textarea{width:100%;min-height:46px;background:#111714;border:1px solid #3a4740;color:var(--text);padding:11px 12px;font:12px var(--sans);border-radius:0}.field textarea{min-height:120px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--lime);outline-offset:1px}.form button{grid-column:1/-1;min-height:50px;border:0;background:var(--lime);color:#172015;font-weight:800;letter-spacing:.5px;cursor:pointer}.privacy{grid-column:1/-1;color:#8e9a91;font-size:10px;line-height:1.6;margin:0}
+footer{border-top:1px solid var(--line);padding:24px 0;color:#9ba69d;font:9px var(--mono);letter-spacing:.6px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:16px 0}.navlinks{gap:14px;flex-wrap:wrap}.hero{padding:65px 0 55px}.hero h1{letter-spacing:-3px}.section{padding:52px 0}.section-head{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}.inquiry{grid-template-columns:1fr;gap:22px}}
+@media(max-width:480px){.wrap{width:calc(100% - 32px)}.form{grid-template-columns:1fr;padding:17px}.field.full{grid-column:auto}.form button,.privacy{grid-column:auto}.process{grid-template-columns:1fr 1fr}.hero h1{font-size:52px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="https://creativeentire.store/">TJH <b>↗</b> CREATIVE<small>ENTIRE</small></a><nav class="navlinks" aria-label="Main navigation"><a href="https://creativeentire.store/">Home</a><a href="https://portfolio.creativeentire.store/">Services</a><a href="https://showcase.creativeentire.store/">Showcase</a><a class="nav-cta" href="#inquiry">START A PROJECT ↗</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">CREATIVE ENTIRE / DIGITAL SERVICES</div><h1>LET'S TURN YOUR<br><em>IDEA INTO SOMETHING REAL.</em></h1><p class="lede">A practical creative partner for small businesses, independent artists and people building something of their own. Websites, digital design and thoughtful improvements — with a clear conversation before the work begins.</p><div class="actions"><a class="btn primary" href="#inquiry">TELL US WHAT YOU'RE BUILDING ↘</a><a class="btn outline" href="mailto:contact@creativeentire.store?subject=Creative%20Entire%20Project%20Inquiry">EMAIL CREATIVE ENTIRE ↗</a></div><p class="hero-note">INDEPENDENT MIND. PRACTICAL BUILDING. DIRECT COMMUNICATION.</p></div></section>
+<section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">01 / WAYS TO WORK TOGETHER</div><h2>START WITH WHAT<br>YOU NEED.</h2></div><p>Transparent starting points. Final scope, timeline and any deposit are agreed in writing before paid work begins.</p></div>
+<div class="grid">
+<article class="card"><span class="num">01 / WEBSITE BUILD</span><h3>Starter Website</h3><p>A clean, responsive web presence for a small business, service provider or independent venture. Project scope and included sections are confirmed before work starts.</p><div class="price">From $300<small>STARTING PRICE</small></div></article>
+<article class="card"><span class="num">02 / ADD-ON</span><h3>Additional Website Pages</h3><p>Expand an existing project with focused pages for services, about information, contact details, products or other agreed content.</p><div class="price">$100<small>PER ADDITIONAL PAGE</small></div></article>
+<article class="card"><span class="num">03 / ARTIST WEBSITES</span><h3>Independent Artist Website</h3><p>A focused online home for an independent artist, musician or creator — a place to introduce the work and direct people to releases, events and contact details.</p><div class="price">From $150<small>STARTING PRICE · SCOPE CONFIRMED FIRST</small></div></article>
+<article class="card"><span class="num">04 / IMPROVEMENTS</span><h3>Website Repairs & Updates</h3><p>Small fixes, content updates, layout improvements and practical cleanup for an existing website. Priced after a quick review of the request.</p><div class="price">Request a quote<small>BASED ON THE WORK REQUIRED</small></div></article>
+<article class="card"><span class="num">05 / DIGITAL DESIGN</span><h3>Creative & Digital Support</h3><p>Promotional graphics, landing-page design, product presentation and other focused digital creative work. Tell us what you need and we'll define a manageable scope.</p><div class="price">Request a quote<small>PROJECT-BASED</small></div></article>
+<article class="card"><span class="num">06 / ONGOING SUPPORT</span><h3>Website Care</h3><p>Discuss ongoing updates and maintenance for a site we've built or reviewed. We'll confirm the work, frequency and price before setting anything up.</p><div class="price">Let's discuss<small>NO AUTOMATIC SUBSCRIPTION</small></div></article>
+</div></div></section>
+<section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">02 / THE PROCESS</div><h2>STRAIGHTFORWARD<br>FROM THE START.</h2></div><p>No vague promises or surprise charges. We define the work together and keep the next step clear.</p></div><div class="process">
+<div class="step"><b>STEP 01</b><h3>Tell us the idea</h3><p>Share what you're trying to build, fix or improve.</p></div>
+<div class="step"><b>STEP 02</b><h3>Confirm the scope</h3><p>We review the request and agree on deliverables, price and timing.</p></div>
+<div class="step"><b>STEP 03</b><h3>Approve & begin</h3><p>Any deposit or payment arrangement is confirmed before work begins.</p></div>
+<div class="step"><b>STEP 04</b><h3>Review & deliver</h3><p>You review the work against the agreed scope before completion.</p></div>
+</div></div></section>
+<section class="section" id="inquiry"><div class="wrap inquiry"><div class="inquiry-copy"><div class="eyebrow">03 / OPEN A PROJECT</div><h2>WHAT ARE YOU<br>WORKING ON?</h2><p>Send a short project brief. This form opens a pre-filled email in your email app; it does not store your information on this website. No payment is required to send an inquiry.</p><p><a class="contact-email" href="mailto:contact@creativeentire.store">contact@creativeentire.store</a></p><p>Creative Entire<br>Timothy James Hair</p></div>
+<form class="form" id="project-form">
+<div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="business">Business / project name</label><input id="business" name="business"></div>
+<div class="field"><label for="service">What do you need?</label><select id="service" name="service" required><option value="">Choose a service</option><option>Starter website</option><option>Independent artist website</option><option>Additional website pages</option><option>Website repair or update</option><option>Creative or digital design</option><option>Ongoing website care</option><option>Not sure yet</option></select></div>
+<div class="field"><label for="budget">Approximate budget</label><select id="budget" name="budget"><option value="">Not sure / let's discuss</option><option>Under $150</option><option>$150–$300</option><option>$300–$500</option><option>$500–$1,000</option><option>$1,000+</option></select></div>
+<div class="field"><label for="timeline">Ideal timing</label><select id="timeline" name="timeline"><option>Flexible</option><option>As soon as practical</option><option>Within 2–4 weeks</option><option>Planning for later</option></select></div>
+<div class="field full"><label for="details">Tell us a little about the project</label><textarea id="details" name="details" placeholder="What are you trying to accomplish? Include a website link if you have one."></textarea></div>
+<button type="submit">PREPARE PROJECT EMAIL ↗</button>
+<p class="privacy">Your email app will open with the details filled in. Review the message and press Send when you're ready.</p>
+</form></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 CREATIVE ENTIRE / TIMOTHY JAMES HAIR</span><span>DIFFERENT WORLDS. ONE CREATIVE SIGNAL.</span><a href="https://creativeentire.store/">CREATIVEENTIRE.STORE ↗</a></div></footer>
+<script>
+document.getElementById('project-form').addEventListener('submit',function(e){
+ e.preventDefault();if(!this.reportValidity())return;
+ const d=new FormData(this);const fields=[['Name','name'],['Email','email'],['Business / project','business'],['Service','service'],['Budget','budget'],['Timing','timeline'],['Project details','details']];
+ const body=fields.map(([label,key])=>label+': '+(d.get(key)||'Not provided')).join('\n\n');
+ const subject='Creative Entire Project Inquiry — '+(d.get('service')||'New project');
+ window.location.href='mailto:contact@creativeentire.store?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
